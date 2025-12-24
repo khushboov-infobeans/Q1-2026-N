@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/khushboovyas/Pictures/frontend/app/page.tsx"],"sourcesContent":["export default function Home() {\n  return (\n    <main>\n      <h1>Welcome to Next + Nest App</h1>\n      <a href=\"/login\">Login</a> | <a href=\"/register\">Register</a>\n    </main>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,8OAAC;;0BACC,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;gBAAE,MAAK;0BAAS;;;;;;YAAS;0BAAG,8OAAC;gBAAE,MAAK;0BAAY;;;;;;;;;;;;AAGvD"}}]
+}

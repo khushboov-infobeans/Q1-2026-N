@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 94, "column": 0}, "map": {"version":3,"sources":["file:///home/khushboovyas/Pictures/frontend/app/login/page.tsx"],"sourcesContent":["'use client';\nimport axios from 'axios';\n\nexport default function Login() {\n  const submit = async (e: any) => {\n    e.preventDefault();\n    const res = await axios.post('http://localhost:3001/auth/login', {\n      email: e.target.email.value,\n      password: e.target.password.value,\n    });\n    localStorage.setItem('token', res.data.token);\n    window.location.href = '/profile';\n  };\n\n  return (\n    <form onSubmit={submit}>\n      <input name=\"email\" placeholder=\"Email\" />\n      <input name=\"password\" type=\"password\" placeholder=\"Password\" />\n      <button>Login</button>\n    </form>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;AADA;;;AAGe,SAAS;IACtB,MAAM,SAAS,OAAO;QACpB,EAAE,cAAc;QAChB,MAAM,MAAM,MAAM,gJAAK,CAAC,IAAI,CAAC,oCAAoC;YAC/D,OAAO,EAAE,MAAM,CAAC,KAAK,CAAC,KAAK;YAC3B,UAAU,EAAE,MAAM,CAAC,QAAQ,CAAC,KAAK;QACnC;QACA,aAAa,OAAO,CAAC,SAAS,IAAI,IAAI,CAAC,KAAK;QAC5C,OAAO,QAAQ,CAAC,IAAI,GAAG;IACzB;IAEA,qBACE,8OAAC;QAAK,UAAU;;0BACd,8OAAC;gBAAM,MAAK;gBAAQ,aAAY;;;;;;0BAChC,8OAAC;gBAAM,MAAK;gBAAW,MAAK;gBAAW,aAAY;;;;;;0BACnD,8OAAC;0BAAO;;;;;;;;;;;;AAGd"}}]
+}
